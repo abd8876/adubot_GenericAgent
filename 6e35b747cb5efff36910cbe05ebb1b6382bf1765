@@ -1,0 +1,4 @@
+P2.1 sealed 6/7.
+Claim #7 (heartbeat.log) migrated to P2.3 DoD.
+Substituted with B+C verifiable oracle receipts.
+See logs/forensics/p2.1-seal/ for cryptographic proofs.
